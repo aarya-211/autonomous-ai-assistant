@@ -1,4 +1,4 @@
-<h1 align="center"> AI-CHATKIT </h1>
+<h1 align="center"> # Autonomous AI Assistant Platform </h1>
 <p align="center">
   <strong style="background-color: green;">English</strong>
   |
